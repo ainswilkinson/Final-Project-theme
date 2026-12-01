@@ -2,7 +2,7 @@
 
 The final product of this section is a large dataset of Census data such as income, industries, modes of transportation, race, and household fuel sources and average air quality measurement aggregated by county for September 10th through 20th of 2024. Below is a picture of some of the final dataset. 
 
-![Screenshot of final dataset table](image-url-or-path)
+![Screenshot of final dataset table](screenshot of dataset.jpg)
 
 
 ### Census API
